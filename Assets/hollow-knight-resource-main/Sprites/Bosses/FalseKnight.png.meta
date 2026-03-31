@@ -1,0 +1,5130 @@
+fileFormatVersion: 2
+guid: 3da7186eaef6d8f4caf82fa7ff928809
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 32
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FalseKnight_0
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 13688
+        width: 22
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e2c12ee39bec0743bf6b220bbdffcaa
+      internalID: -1824768790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle1
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 13289
+        width: 612
+        height: 391
+      alignment: 9
+      pivot: {x: 0.4299268, y: 0.0137917595}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d8c8e06dcddb154080daf8fa9dbdc23
+      internalID: 814810002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle2
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 13290
+        width: 612
+        height: 393
+      alignment: 9
+      pivot: {x: 0.41975582, y: 0.0073652193}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 623712011571784438033d7922e95ad0
+      internalID: 87458002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle3
+      rect:
+        serializedVersion: 2
+        x: 1259
+        y: 13287
+        width: 612
+        height: 391
+      alignment: 9
+      pivot: {x: 0.41891578, y: 0.015302809}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b28fa72ef9e486043993c691d629ed3b
+      internalID: -83756694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle4
+      rect:
+        serializedVersion: 2
+        x: 1878
+        y: 13286
+        width: 612
+        height: 386
+      alignment: 9
+      pivot: {x: 0.42344993, y: 0.017383318}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70d4221fb3001be40827f754e02f92b3
+      internalID: -1372657298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: idle5
+      rect:
+        serializedVersion: 2
+        x: 2497
+        y: 13286
+        width: 613
+        height: 387
+      alignment: 9
+      pivot: {x: 0.4323587, y: 0.0206466}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec4254fcabcd3d546ad345b2243c0f45
+      internalID: -325361936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_6
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 13270
+        width: 27
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aff3f9185dce26347af0f02b20a04475
+      internalID: -2098209938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: turn1
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 12857
+        width: 510
+        height: 392
+      alignment: 9
+      pivot: {x: 0.3112651, y: 0.055422414}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35232396f4471b546842ba69b60b1ba2
+      internalID: 1543944429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: turn2
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 12877
+        width: 548
+        height: 388
+      alignment: 9
+      pivot: {x: 0.29459143, y: 0.0154387485}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e57c849aeb90c554e8f013b3a5bb5c8c
+      internalID: -2032642108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_9
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 12859
+        width: 6
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 552b826a0eb529d4f82c48690f34c141
+      internalID: 765942842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RunBefore1
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 12470
+        width: 572
+        height: 344
+      alignment: 9
+      pivot: {x: 0.50827163, y: 0.028553098}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ca22a8d13f2f5b4184e014eb32289c0
+      internalID: 432940294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RunBefore2
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 12471
+        width: 561
+        height: 379
+      alignment: 9
+      pivot: {x: 0.51445335, y: 0.020953579}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37373cf5d15ae8f4f9035bdf6bee56f0
+      internalID: -347801457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_12
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 12454
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6dd285985282b5040859129529d3c99d
+      internalID: 1470259617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_13
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 12454
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a01b5744bfa77d4fb6e57d862577bb8
+      internalID: 548120431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: run1
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 11937
+        width: 594
+        height: 364
+      alignment: 9
+      pivot: {x: 0.532689, y: 0.092051744}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f03a541e6729e404e8c3f2fc57e8fd0e
+      internalID: -1593271226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: run2
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 11957
+        width: 537
+        height: 489
+      alignment: 9
+      pivot: {x: 0.5404944, y: 0.06207862}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: baccbd9549d0b6f439401c60f3e09dac
+      internalID: -574833085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: run3
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 11956
+        width: 514
+        height: 464
+      alignment: 9
+      pivot: {x: 0.5345903, y: 0.007810395}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 967ef7ec504f6564693dad64f7f2c4a3
+      internalID: -146337231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: run4
+      rect:
+        serializedVersion: 2
+        x: 2003
+        y: 11959
+        width: 501
+        height: 438
+      alignment: 9
+      pivot: {x: 0.4083386, y: 0.008755619}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef6a4c67d35b0a849817748ae2cd964b
+      internalID: 495358512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: run5
+      rect:
+        serializedVersion: 2
+        x: 2624
+        y: 11956
+        width: 500
+        height: 471
+      alignment: 9
+      pivot: {x: 0.42636183, y: 0.048154276}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bb707dd0b7c0754597595502959e617
+      internalID: 636970666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumpBefore1
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 11533
+        width: 607
+        height: 400
+      alignment: 9
+      pivot: {x: 0.408569, y: 0.07203369}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b0f7230f647d36429ae54654352c883
+      internalID: 1681737137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumpBefore2
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 11553
+        width: 579
+        height: 330
+      alignment: 9
+      pivot: {x: 0.37673703, y: 0.023399029}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22951f5d7e8a7d04c8cefe8bd615e2f4
+      internalID: -819890980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumpBefore3
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 11555
+        width: 559
+        height: 312
+      alignment: 9
+      pivot: {x: 0.35224012, y: 0.017997546}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2dab6a8a49243004890fdc4e49df4a75
+      internalID: 1265577522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_22
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 11536
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3bf7f6857dd029145beb2203b6cf5adb
+      internalID: 984920474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump1
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 11174
+        width: 595
+        height: 355
+      alignment: 9
+      pivot: {x: 0.65044564, y: 0.049664393}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef72bed3aa291d74bac0eca287834e00
+      internalID: -2104757261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump2
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 11191
+        width: 596
+        height: 327
+      alignment: 9
+      pivot: {x: 0.6728794, y: 0.061544344}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68566e59aacbd4f468d48f9fc21a49ae
+      internalID: -1518340794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump3
+      rect:
+        serializedVersion: 2
+        x: 1219
+        y: 11188
+        width: 599
+        height: 322
+      alignment: 9
+      pivot: {x: 0.6816983, y: 0.101489715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 645c80b5634062e41b163b39bdc42649
+      internalID: -1558795122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jump4
+      rect:
+        serializedVersion: 2
+        x: 1827
+        y: 11191
+        width: 598
+        height: 327
+      alignment: 9
+      pivot: {x: 0.67371464, y: 0.060430404}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b3d3e319382981448088227bcaa95b4
+      internalID: -1467121987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_27
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 11173
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c83b34644b294949a0812c62eaca017
+      internalID: 521489793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumpLand1
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 10764
+        width: 607
+        height: 401
+      alignment: 9
+      pivot: {x: 0.41005602, y: 0.07275512}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c1f1aff0efef4b49867d7885ce6bcd7
+      internalID: -2108939952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumpLand2
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 10786
+        width: 579
+        height: 331
+      alignment: 9
+      pivot: {x: 0.37721172, y: 0.018899877}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70cb165952789504686b0fc9056511e6
+      internalID: -686951760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumpLand3
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 10787
+        width: 559
+        height: 312
+      alignment: 9
+      pivot: {x: 0.35794094, y: 0.024110451}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24301a9ec8ec4ab44a0241e23eb1a526
+      internalID: -1364050735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_31
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 10769
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 937bc438d013f0542988a802c8e7346e
+      internalID: 286099358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_32
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 10768
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb137b1e5b1f92544813c62486474bf5
+      internalID: 1751155391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_33
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 10768
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff23f3ac8d720b944ae6b6e11ce83794
+      internalID: 1054064206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_34
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 10765
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63a56f782a64f774ea105e845dff5cf1
+      internalID: 1028193295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_35
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 10768
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6430b67b28e3f343a97410bd199fd12
+      internalID: -763651217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_36
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 10768
+        width: 4
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa944d8ad7a8e5c4a8b5cf695e666cd0
+      internalID: 1686954873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_37
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 10768
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c128cc5b9106c634b92ee8822cf886d2
+      internalID: 886882592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AttackBefore1
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 10375
+        width: 546
+        height: 386
+      alignment: 9
+      pivot: {x: 0.55987066, y: 0.011817418}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e22e87a4644318c4d83e1d34285a9808
+      internalID: 742447035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AttackBefore2
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 10366
+        width: 563
+        height: 372
+      alignment: 9
+      pivot: {x: 0.60183203, y: 0.034646966}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10efc8eefc5363f459b0942b950008cd
+      internalID: -1970331558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AttackBefore3
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 10369
+        width: 539
+        height: 367
+      alignment: 9
+      pivot: {x: 0.5825458, y: 0.028410785}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32a72e74ea8db4e478e93392fbe2219c
+      internalID: 1328336405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AttackBefore4
+      rect:
+        serializedVersion: 2
+        x: 1799
+        y: 10360
+        width: 523
+        height: 364
+      alignment: 9
+      pivot: {x: 0.5671121, y: 0.049482744}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d366f136c0beea4f8e6cbe0195a045a
+      internalID: -906962727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AttackBefore5
+      rect:
+        serializedVersion: 2
+        x: 2343
+        y: 10366
+        width: 563
+        height: 372
+      alignment: 9
+      pivot: {x: 0.6025651, y: 0.034492083}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0de78d074d963274d90708b2efab0706
+      internalID: 355126699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AttackBefore6
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 9963
+        width: 540
+        height: 368
+      alignment: 9
+      pivot: {x: 0.58476394, y: 0.032226562}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3affeeb715507c54aa8ee9df20646c6c
+      internalID: 1563806886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack1
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 9320
+        width: 539
+        height: 629
+      alignment: 9
+      pivot: {x: 0.27828938, y: 0.08021785}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d87e69848ecb884ab7d18f6034d2ead
+      internalID: 1917968022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_45
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 9860
+        width: 46
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16ddf209c1a24094887282e7e91528f7
+      internalID: -1112870353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_46
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 9880
+        width: 10
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89c025f05510b9c40819a9787c6a0f62
+      internalID: 354119474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_47
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 9875
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2cb960965a227334c9532ec49649ac20
+      internalID: -1992278966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_48
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 9867
+        width: 52
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a77de6e1d7cc5794eae1e1b0309a001b
+      internalID: 1095154890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_49
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 9877
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2daa2f3d5c5d1045bb92ad87c396bfd
+      internalID: 1224684208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_50
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 9857
+        width: 43
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eaa8c76ebd84523498a13885945437b7
+      internalID: 544566377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_51
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 9868
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cafa00604e5d0141abd3a1b7fefb4ed
+      internalID: 1934281759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_52
+      rect:
+        serializedVersion: 2
+        x: 1106
+        y: 9862
+        width: 20
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fdf07b8dbc4ee8d4ab027503c20d7272
+      internalID: 529928886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_53
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 9853
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab3880a07f213444cb58b55e1b687d58
+      internalID: 247094504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_54
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 9839
+        width: 48
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97ef798db9d50df4a97c552027f1b264
+      internalID: 2104331774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack2
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 9364
+        width: 604
+        height: 449
+      alignment: 9
+      pivot: {x: 0.06898084, y: 0.0015725049}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa1154de17c0c344d9157dd6aee25a2d
+      internalID: 917140577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_56
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 9348
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97fd5c686b7b5944f8e168a28fa34df4
+      internalID: -1647356320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack3
+      rect:
+        serializedVersion: 2
+        x: 1556
+        y: 9339
+        width: 531
+        height: 341
+      alignment: 9
+      pivot: {x: 0.014242456, y: 0.087461054}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b6f3e1e15072994ea30df2e70c51b96
+      internalID: -2118279823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_58
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 9347
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2939dcbaca7d9f488645f2ca0436bad
+      internalID: 90669130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_59
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 9325
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e69aa9ea84ef5d54ba4cbb0309cc7e8e
+      internalID: 1323667481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AttackRecover1
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 8718
+        width: 542
+        height: 597
+      alignment: 9
+      pivot: {x: 0.43998602, y: 0.04606856}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 775db063e1e3c2e43a65b15888165a1c
+      internalID: -1833285246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AttackRecover2
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 8738
+        width: 405
+        height: 558
+      alignment: 9
+      pivot: {x: 0.47494438, y: 0.01047092}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51a647e51d30a3b419582f523ac9b53b
+      internalID: 1682352574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AttackRecover3
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 8740
+        width: 503
+        height: 491
+      alignment: 9
+      pivot: {x: 0.4680188, y: 0.0062253373}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e782dff101af27d4cae39727d9577371
+      internalID: 568876471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AttackRecover4
+      rect:
+        serializedVersion: 2
+        x: 2083
+        y: 8737
+        width: 560
+        height: 385
+      alignment: 9
+      pivot: {x: 0.2540135, y: 0.024180703}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 274d47d6f50b05c408b57c91b7af5437
+      internalID: 930650790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AttackRecover5
+      rect:
+        serializedVersion: 2
+        x: 2678
+        y: 8738
+        width: 603
+        height: 387
+      alignment: 9
+      pivot: {x: 0.34760767, y: 0.016308846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3fc68ab8e3ca89419fd81891a5be1c8
+      internalID: 1630960925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumpAttackUp1
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 8299
+        width: 597
+        height: 339
+      alignment: 9
+      pivot: {x: 0.62503666, y: 0.013239767}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 562cbc5252bb39c43887f00c8c2a8cd9
+      internalID: -1726178173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumpAttackUp2
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 8304
+        width: 600
+        height: 346
+      alignment: 9
+      pivot: {x: 0.6896659, y: 0.024958793}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6517251e66d7b114089bbec1cfb77527
+      internalID: -1429699708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumpAttackUp3
+      rect:
+        serializedVersion: 2
+        x: 1478
+        y: 8291
+        width: 617
+        height: 400
+      alignment: 9
+      pivot: {x: 0.70268047, y: 0.053935546}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d26057b48d4f2a84798763e13ae44cf3
+      internalID: 343854305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumpAttackUp4
+      rect:
+        serializedVersion: 2
+        x: 2166
+        y: 8305
+        width: 641
+        height: 409
+      alignment: 9
+      pivot: {x: 0.71314275, y: 0.024624178}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b8197c342fc1864cbd7cf599570f6fe
+      internalID: -375481884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumpAttackUp5
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 7854
+        width: 652
+        height: 428
+      alignment: 9
+      pivot: {x: 0.7166818, y: 0.08033938}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5e6fa0ba31f8684da3a86348bddae37
+      internalID: 558296277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_70
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 7854
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ac6eeaae7d650f419284161155b9c27
+      internalID: 1378587634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JUmpAttack1
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 7294
+        width: 669
+        height: 518
+      alignment: 9
+      pivot: {x: 0.5540693, y: 0.03566904}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 961952f70737eed40976f863610990cb
+      internalID: 751758123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JUmpAttack2
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 7218
+        width: 520
+        height: 623
+      alignment: 9
+      pivot: {x: 0.044535946, y: 0.17516051}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7b2e51939f4af8459b2f622e0bebf82
+      internalID: 1124904831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_73
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 7202
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 566083583a4c2e04dbb45414a4881762
+      internalID: 2033870001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_74
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 7202
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d88ad31301f1e0543919f34add6b0696
+      internalID: -1173925341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_75
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 7199
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efa5b56f1f522594a87c1394c5666c60
+      internalID: 77664113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_76
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 7202
+        width: 19
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3513c674f2a230c409b7f7475878dc1a
+      internalID: -1603534707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_77
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 7200
+        width: 40
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24b24679d729d88439937bff03946a2d
+      internalID: -587893512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_78
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 7199
+        width: 26
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b06ff16bfd7ff6e42a074af0d160f6d5
+      internalID: 1227647383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JUmpAttack3
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 6655
+        width: 393
+        height: 540
+      alignment: 9
+      pivot: {x: 0.44887623, y: 0.009348777}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5770c717048c41f409cf60504bfe7b57
+      internalID: 1535161277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_80
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 7190
+        width: 7
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d6dfbdb5b8286b40842c220aad07ded
+      internalID: -200816759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JUmpAttack4
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 6604
+        width: 464
+        height: 477
+      alignment: 9
+      pivot: {x: 0.48257643, y: 0.018026484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d390537df47c1440b1dcea59eb3fcc5
+      internalID: -2090738718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JUmpAttack5
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 6165
+        width: 589
+        height: 424
+      alignment: 9
+      pivot: {x: 0.35133487, y: 0.04779398}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38c031e6a0ef5384fb31cd6d9b365a85
+      internalID: 1964808263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JUmpAttack6
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 6184
+        width: 603
+        height: 387
+      alignment: 9
+      pivot: {x: 0.38994217, y: 0.023567457}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 719c41dfc7e3236459bbf1c840569916
+      internalID: 16559330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun1
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 5679
+        width: 580
+        height: 375
+      alignment: 9
+      pivot: {x: 0.5443252, y: 0.040227864}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5627be7974f6a98419f9019a4c1bad06
+      internalID: -943006089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun2
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 5650
+        width: 466
+        height: 512
+      alignment: 9
+      pivot: {x: 0.8130758, y: 0.18725967}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14f1eafd32724c44ca10f3d593e3d78f
+      internalID: -1586323893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun3
+      rect:
+        serializedVersion: 2
+        x: 1533
+        y: 5673
+        width: 482
+        height: 337
+      alignment: 9
+      pivot: {x: 0.8879187, y: 0.1049399}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbbff2d35c384924eb8e21c58fa37b71
+      internalID: -1076641646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun4
+      rect:
+        serializedVersion: 2
+        x: 2417
+        y: 5675
+        width: 456
+        height: 346
+      alignment: 9
+      pivot: {x: 0.6872537, y: 0.03009139}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e388937e97629c42890ff19281c20e1
+      internalID: -1505345918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun5
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 5102
+        width: 468
+        height: 382
+      alignment: 9
+      pivot: {x: 0.6724914, y: 0.10027022}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c707df18ecd9b745b12946b53f2185f
+      internalID: 1445733354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun6
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 4626
+        width: 396
+        height: 339
+      alignment: 9
+      pivot: {x: 0.6243684, y: 0.060146455}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07e349c0cd2ad6944a791325f85c88ea
+      internalID: 718037111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun7
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 4639
+        width: 342
+        height: 450
+      alignment: 9
+      pivot: {x: 0.5245704, y: 0.026865235}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f76bee9cf4dbb5d4cb687213a038c555
+      internalID: -1667081862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun8
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 4640
+        width: 348
+        height: 450
+      alignment: 9
+      pivot: {x: 0.5244081, y: 0.022541232}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a2d77c5362eca04ea5790f541bc6598
+      internalID: 1597116249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stun9
+      rect:
+        serializedVersion: 2
+        x: 1317
+        y: 4643
+        width: 369
+        height: 458
+      alignment: 9
+      pivot: {x: 0.55002666, y: 0.017180463}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af5874c8015660b44ac08405807b0378
+      internalID: 295042574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StunOpen1
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 4135
+        width: 349
+        height: 482
+      alignment: 9
+      pivot: {x: 0.61130834, y: 0.07517911}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f80a713475f163b4ba5b7ae3c46fdcbf
+      internalID: -1759781713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StunOpen2
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 4155
+        width: 348
+        height: 455
+      alignment: 9
+      pivot: {x: 0.5648558, y: 0.036741287}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ad1777a2602eb645b561325a7498456
+      internalID: -1828022033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StunOpen3
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 4154
+        width: 396
+        height: 456
+      alignment: 9
+      pivot: {x: 0.5259478, y: -0.0073520592}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2931c0572dc618444b02514465a81121
+      internalID: 760646058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StunOpen4
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 4155
+        width: 388
+        height: 455
+      alignment: 9
+      pivot: {x: 0.53149825, y: 0.040896505}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15d9edbd5dfc51d4899d269794b9f11a
+      internalID: 948824121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_97
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 4142
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb29f912541e8744097e51955963ae17
+      internalID: -1506063372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_98
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 4141
+        width: 6
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 318f9a97ba5b95d43985e007ab77fede
+      internalID: 1747134089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_99
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 4139
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac2e19c5b2e69f144b150197e0513b0f
+      internalID: -494203549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_100
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 4138
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b37d155ebfed184daa7b811b1dc0e1f
+      internalID: -2038941939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StunOpen5
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 3654
+        width: 383
+        height: 477
+      alignment: 9
+      pivot: {x: 0.53727514, y: 0.08361279}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b963c688235e024fb96ff00b02edbed
+      internalID: -621908720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Death1-0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 3193
+        width: 344
+        height: 460
+      alignment: 9
+      pivot: {x: 0.542757, y: 0.01238536}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a10e81dccdef664f843e48f1f4118bc
+      internalID: 1347563135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Death1-1
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 3192
+        width: 356
+        height: 459
+      alignment: 9
+      pivot: {x: 0.5516447, y: 0.039361957}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53f98673b800d8d41ae51f487b6f167c
+      internalID: -556618624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Death1-2
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 3191
+        width: 352
+        height: 459
+      alignment: 9
+      pivot: {x: 0.5626774, y: 0.043367673}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b199d17a388200c45b28c6e089f0decf
+      internalID: -1200807075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_105
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 3190
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6fadc4481eb62149ae46b43cd93cc78
+      internalID: -982724606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Death2-0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 2974
+        width: 220
+        height: 211
+      alignment: 9
+      pivot: {x: 0.21586153, y: 0.49128383}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 739b968187a18514eb9dc6dbc0479ccc
+      internalID: -106385383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Death2-1
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 2995
+        width: 198
+        height: 187
+      alignment: 9
+      pivot: {x: 0.03572144, y: 0.52949274}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1fd21f65c9e28144cb6174fe35c0fd73
+      internalID: -2027651698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Death2-2
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 2996
+        width: 250
+        height: 130
+      alignment: 9
+      pivot: {x: -0.073625974, y: 0.49999812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41bd0cc949b77194092a18b67dc218b4
+      internalID: -1628950761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Death2-3
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 2996
+        width: 237
+        height: 134
+      alignment: 9
+      pivot: {x: -0.074060366, y: 0.44511756}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f762ecd4c470c6b4e9d42a728b71a2cb
+      internalID: -272857103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_110
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 2829
+        width: 117
+        height: 138
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e739fa02c6bfa14eb4676faca4ba501
+      internalID: -539452648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_111
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 2851
+        width: 117
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e821b8e04e4ed847926a32dcbb09eea
+      internalID: -1986621966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_112
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 2851
+        width: 117
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74c8e8335ce4a0f458efc98c0d608a27
+      internalID: -603767113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_113
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 2851
+        width: 116
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73393785501de754f843ff5d7abd73f7
+      internalID: -1451825406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_114
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 2851
+        width: 117
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e3420390d9156e419148538c51339db
+      internalID: -1679853638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_115
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 2667
+        width: 109
+        height: 158
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9e7693c3c8dd114fa3fed1316384813
+      internalID: 567746520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_116
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 2689
+        width: 118
+        height: 108
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fdc5919a71076a643ac5c3b8f4de8cbf
+      internalID: 1338818468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_117
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 2686
+        width: 117
+        height: 119
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c2f80e780d4d9141893e5cae0366e77
+      internalID: 1630923828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_118
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 2671
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a41f0f80067f5c24a93d58c7ba58e16f
+      internalID: -336126581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_119
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 2670
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 452066cfca63dde42b143ea37a72ffa3
+      internalID: 820069013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StunEnd1
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 2079
+        width: 511
+        height: 578
+      alignment: 9
+      pivot: {x: 0.4447549, y: 0.029581988}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16f61a9794b17c54fa9743ae9a283b4a
+      internalID: 1754113046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StunEnd2
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 2097
+        width: 446
+        height: 558
+      alignment: 9
+      pivot: {x: 0.5632965, y: 0.05798646}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71a4a798daacd744dbf36ce107147424
+      internalID: 1611722407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StunEnd3
+      rect:
+        serializedVersion: 2
+        x: 1316
+        y: 2114
+        width: 435
+        height: 548
+      alignment: 9
+      pivot: {x: 0.5512344, y: 0.03365354}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: edb03b4d3b1fd914ca51125dfe2f2d21
+      internalID: 698670806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_123
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 2063
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9a292fe56f55ef45a0a750d3cef6313
+      internalID: -1825313709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_124
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 2063
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c6bb5b0300c83141987744ae7c64e7a
+      internalID: -1625372131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_125
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 2063
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c571e2275cf5fd43a4c3c7e0997661f
+      internalID: 1612547960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_126
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 2063
+        width: 4
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a363d552bb2778f498862156440998a9
+      internalID: -781269560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_127
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 2063
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 198b2c647f424354eae8eac50d731018
+      internalID: 617420748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_128
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 2060
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c8738f99d6152e4a96bd2153ba21586
+      internalID: 764006158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_129
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 2063
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8736d260388627c4f93cd36095eb186b
+      internalID: 1242302873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_130
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 2063
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90f3843a5348cda438ee7cc48d68f9c1
+      internalID: -10405825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_131
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 2060
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2217fed0cd951c447b7f5d3ac3242f44
+      internalID: 170707065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Death1
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 1590
+        width: 291
+        height: 337
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 346c92d5d07223f47b564c86e1e5f82e
+      internalID: 1115365071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Death2
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 1589
+        width: 396
+        height: 332
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e036523e5d7e2b64f871041387bfcffb
+      internalID: 1074361360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Death3
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 1593
+        width: 342
+        height: 449
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93342e6a66cdb33478dbfb821ea8c739
+      internalID: 198239553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Death4
+      rect:
+        serializedVersion: 2
+        x: 1317
+        y: 1596
+        width: 348
+        height: 449
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6304cab8f4daa5247afc067b77cf6f5d
+      internalID: 308973605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Death5
+      rect:
+        serializedVersion: 2
+        x: 1739
+        y: 1599
+        width: 369
+        height: 458
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2949f810cf98b6e43b1d1bfe2638c79d
+      internalID: -1104456533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_137
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1573
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cad5627ac92ef8b4abf48fb630bb1f19
+      internalID: 873446993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_138
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 1573
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82cff3c05aed33047893e8a86470854b
+      internalID: -1912433872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_139
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 1573
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80918f96cf036e843b5db456674af15a
+      internalID: -1794206659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_140
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 1570
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffa5323ee348fb344a0b01cd441e82a1
+      internalID: -699975507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_141
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 1308
+        width: 346
+        height: 259
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1942dac0bdccad040b45befca6172bb7
+      internalID: 1542622092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_142
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1292
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3562765b584d08f4c94c34499fdf3711
+      internalID: -226222873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_143
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 1292
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc2ee8f7d15993c42ad2da8f71360c54
+      internalID: 51133567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_144
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 1292
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfa10ac09ad107a4db4be2e7b15e6f64
+      internalID: 1076182194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_145
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 1292
+        width: 4
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a697fa0850563e4489d87fa422a805aa
+      internalID: 1502617189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_146
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 1292
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f09d470867d5ff343b3900b344210eee
+      internalID: 1931835358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_147
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 1289
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53814320ee6969b4ca50fa00818a56c6
+      internalID: 1876897003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_148
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 1292
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5e0d6e8104bf6e46b003ae460213023
+      internalID: -1961936181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_149
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 1292
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a15ee86fb4f9fc64caf7316a45e373fb
+      internalID: 462643073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_150
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 1292
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca0d5bfdb0151ee4aa2a4827f1f08476
+      internalID: 1649422706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_151
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 1289
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f77e6868ee35734439d95942cea945a8
+      internalID: 853446542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_152
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 1088
+        width: 194
+        height: 189
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d435e74708aae74428133bcabbd82bbf
+      internalID: 114754768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_153
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 1087
+        width: 188
+        height: 188
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70621eb8e45f7c4449668b4a240a570b
+      internalID: -371889149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_154
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 1103
+        width: 211
+        height: 183
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d84bbdc1f39f7c84f92b850be3112e8f
+      internalID: 1822240691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_155
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 1113
+        width: 240
+        height: 167
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb23ee99f1857384c8e19be2a0fbf1d6
+      internalID: 204609270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_156
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 1098
+        width: 258
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0ffc90a8931085419ab1babba7fd769
+      internalID: -1996988841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_157
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 1084
+        width: 254
+        height: 161
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d253b36620e90c34992c784508fda8f5
+      internalID: 92117726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_158
+      rect:
+        serializedVersion: 2
+        x: 1653
+        y: 1082
+        width: 257
+        height: 170
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39f16e16aa8a0fe46b6f2bc5356bea53
+      internalID: 1864649616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_159
+      rect:
+        serializedVersion: 2
+        x: 1933
+        y: 1070
+        width: 248
+        height: 179
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e56f09e27ba1254fb83ce1dc208b824
+      internalID: 1450414277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_160
+      rect:
+        serializedVersion: 2
+        x: 2218
+        y: 1061
+        width: 235
+        height: 188
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 616e6529d628ace40aa7f5b1f3953e22
+      internalID: 297382964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_161
+      rect:
+        serializedVersion: 2
+        x: 2494
+        y: 1052
+        width: 232
+        height: 203
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba4a09235a964f345baef475f857336f
+      internalID: 1723866692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_162
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1036
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61c59afa4cc78d04a85bf42b6035d834
+      internalID: -599518274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_163
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 1036
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a40c51278fd15624881f3bdb85c2ab3b
+      internalID: 1576045162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_164
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 1036
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9073b896c78d1c4db912867e2b49442
+      internalID: -1273430083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_165
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 1036
+        width: 4
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e24eaf26d14439f479323572f2340e79
+      internalID: -1611832873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_166
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 1036
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff7e880efe1b61640990594541f74c08
+      internalID: -1012838824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_167
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 1033
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4eebc379545f90c479036ffbabd4afc6
+      internalID: 1100493240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_168
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 1036
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78a88e64409a4044985eeed355e9cca2
+      internalID: -1605145529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_169
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 1036
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c8346cac2f321c4e8b1ac47431093b0
+      internalID: -1783299787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_170
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 1036
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf225694f0908df42997fb61d4fa78a8
+      internalID: -952159177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_171
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 1033
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1fb9a7434a40d3440aff7138e0a24a21
+      internalID: 1927347119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_172
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 834
+        width: 220
+        height: 195
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4ac2111a7dc9124eacbbd6a3b5e6d9a
+      internalID: -2135303648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_173
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 839
+        width: 198
+        height: 187
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5093509f772db24d8ea209a2b58fed7
+      internalID: -932020288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_174
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 840
+        width: 250
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12b2f7a3565708943923d536ed732ffc
+      internalID: -270478175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_175
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 840
+        width: 237
+        height: 133
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 669997b8b24442549ad91e4db900cd91
+      internalID: -1546963757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_176
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 818
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec46fec2ba99d654e9fe80e0d87b3768
+      internalID: -1572376330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_177
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 818
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41d4ece412dc1dc428a82d30cbeb56fe
+      internalID: 1654058683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_178
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 818
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89b7a2d5fce76904bb4687f19f359fec
+      internalID: -535244407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_179
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 818
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19dc6d9401a0c03419852181ae32f467
+      internalID: -1587567118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_180
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 553
+        width: 169
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97d31308a118ce8419b076ca9ce7ba63
+      internalID: -940131341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_181
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 553
+        width: 170
+        height: 257
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78a8d62a1c6dd414588f98f403f4e029
+      internalID: -1362608421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_182
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 554
+        width: 171
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 829a355f7276a3348a7917fe7314ee2b
+      internalID: -851479944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_183
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 551
+        width: 169
+        height: 258
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 188712aced7b333499f8cd171d1d95bc
+      internalID: 355464967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_184
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 554
+        width: 169
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aebf66b9c5d903b40a78d59663c5e110
+      internalID: 854666872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_185
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 535
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfad030fe2c2a3241a637f592f7a3438
+      internalID: -1827559728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_186
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 535
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e60b855cac6c2e4b85b72dbfcef08ba
+      internalID: 522953371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_187
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 535
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8d0a8c96e60374408dcfb095beec7dd
+      internalID: -220844456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_188
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 535
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b97264cede9f1bc409c0d92957b1eb5f
+      internalID: 640132007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_189
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 532
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07f87a4163741394a904176487e4a0e7
+      internalID: -1700439492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_190
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 532
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cdd52272197e7740bbde6e1e6f44d73
+      internalID: 945848097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_191
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 383
+        width: 147
+        height: 142
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6a002fee3428834eb1f58ef8cb56879
+      internalID: 316046114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_192
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 383
+        width: 150
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5eadc64a90efe0e4f8653901efcec4cc
+      internalID: -957293403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_193
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 383
+        width: 148
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e18ea4e3ef15184f96871757696c5b0
+      internalID: -1515994049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_194
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 383
+        width: 146
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 569f3cb181470df4e8868d2aefc4c299
+      internalID: 794684433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_195
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 383
+        width: 156
+        height: 142
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6741b8cabf9d10f419b443b8b4c84df9
+      internalID: -1198689957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_196
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 383
+        width: 156
+        height: 143
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3ceb0dc2aae84847aac48903973dec2
+      internalID: 295653665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_197
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 383
+        width: 144
+        height: 145
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a61faf6561b6eb4ba0e0d27f0ff3134
+      internalID: -1892740912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_198
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 367
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2972eb1d52f59f54c93b4783f5510bf6
+      internalID: 1188675148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_199
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 367
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: deb0ff5840bfd5948875430508302551
+      internalID: 740232365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_200
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 367
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 612dec5f2f61ef746b0cc26874a9a548
+      internalID: 857358213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_201
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 367
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c4f6980e1ea75845870d3f158d5570a
+      internalID: 1149153807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_202
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 364
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5491d88ad1559b542bf8e4cad9e560cd
+      internalID: -1340448293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_203
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 367
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c061914fcc9e7a4083d8d9980fa51f4
+      internalID: -57061803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_204
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 367
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fed84f721c71f0f49afb6bf064cfb387
+      internalID: 977428721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_205
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 367
+        width: 4
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4dcc9b29ca85cbc4d84d1299ae9b6854
+      internalID: -1051021461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_206
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 364
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c707c0864ab823643b7b744341e14be7
+      internalID: -1374419541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_207
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 364
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e5dde8ad5d01e249bcdbf223ef7af8a
+      internalID: -358073912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_208
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 205
+        width: 155
+        height: 144
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 666bf7a90a7a3c844819784695334239
+      internalID: -1421957805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_209
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 205
+        width: 154
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8593138e6184a8144885ffb0235b7255
+      internalID: -1331370024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_210
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 213
+        width: 155
+        height: 147
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 051aa40dee60d9c47b981686686b3930
+      internalID: 1779574811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_211
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 206
+        width: 155
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c94fa2685e61dfb4ba77b73ea084cabb
+      internalID: -209981236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_212
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 184
+        width: 156
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84b8b25b55784f044a1a12931e47a9f7
+      internalID: -2116890440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_213
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 186
+        width: 158
+        height: 154
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a161911c3c0480f41996a9311f1d58b4
+      internalID: 356270381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_214
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 185
+        width: 158
+        height: 155
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e402397ad6813f040b57236ce2dfceb0
+      internalID: 1921207949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_215
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 186
+        width: 158
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5803e32c37117b74ea6c02eb0ab7bfe6
+      internalID: -1426862476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_216
+      rect:
+        serializedVersion: 2
+        x: 1364
+        y: 187
+        width: 162
+        height: 151
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 196cbdec1a57f0f47989083777dba687
+      internalID: -929164312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_217
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 168
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfd1b0ef74074d1439559ed3525bd299
+      internalID: -784305228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_218
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 168
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a33b5cbe4d62e754da9ebc015afd2bd2
+      internalID: -906233022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_219
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 168
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 920f033758486d242bcd0ad7770138b0
+      internalID: -1217878387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_220
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 168
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f244d45df3dc10c43855fbd1ddf42b82
+      internalID: 522184126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_221
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 165
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48644e8d870aa9245ae5c8158fed43c5
+      internalID: -1727943459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_222
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 168
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d781a9e816a354b408513d01250f971f
+      internalID: -2101486678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_223
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 165
+        width: 25
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a04366a581b3ab4083c6855c81777f0
+      internalID: 1050322460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_224
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 4
+        width: 152
+        height: 157
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bcc011aca20962d49acd55e8e1bcbac0
+      internalID: 2112311542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_225
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 5
+        width: 149
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6671b7e3f4fffd46b861ac2f2bf600c
+      internalID: 1694163393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_226
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 6
+        width: 152
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cafde11bd8bfe748991e3a9c138615f
+      internalID: -908525561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FalseKnight_227
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 3
+        width: 151
+        height: 155
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e691a29ee0b470a43904102865e5b355
+      internalID: -1873417223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Attack1: 1917968022
+      Attack2: 917140577
+      Attack3: -2118279823
+      AttackBefore1: 742447035
+      AttackBefore2: -1970331558
+      AttackBefore3: 1328336405
+      AttackBefore4: -906962727
+      AttackBefore5: 355126699
+      AttackBefore6: 1563806886
+      AttackRecover1: -1833285246
+      AttackRecover2: 1682352574
+      AttackRecover3: 568876471
+      AttackRecover4: 930650790
+      AttackRecover5: 1630960925
+      Death1: 1115365071
+      Death1-0: 1347563135
+      Death1-1: -556618624
+      Death1-2: -1200807075
+      Death2: 1074361360
+      Death2-0: -106385383
+      Death2-1: -2027651698
+      Death2-2: -1628950761
+      Death2-3: -272857103
+      Death3: 198239553
+      Death4: 308973605
+      Death5: -1104456533
+      FalseKnight_0: -1824768790
+      FalseKnight_100: -2038941939
+      FalseKnight_105: -982724606
+      FalseKnight_110: -539452648
+      FalseKnight_111: -1986621966
+      FalseKnight_112: -603767113
+      FalseKnight_113: -1451825406
+      FalseKnight_114: -1679853638
+      FalseKnight_115: 567746520
+      FalseKnight_116: 1338818468
+      FalseKnight_117: 1630923828
+      FalseKnight_118: -336126581
+      FalseKnight_119: 820069013
+      FalseKnight_12: 1470259617
+      FalseKnight_123: -1825313709
+      FalseKnight_124: -1625372131
+      FalseKnight_125: 1612547960
+      FalseKnight_126: -781269560
+      FalseKnight_127: 617420748
+      FalseKnight_128: 764006158
+      FalseKnight_129: 1242302873
+      FalseKnight_13: 548120431
+      FalseKnight_130: -10405825
+      FalseKnight_131: 170707065
+      FalseKnight_137: 873446993
+      FalseKnight_138: -1912433872
+      FalseKnight_139: -1794206659
+      FalseKnight_140: -699975507
+      FalseKnight_141: 1542622092
+      FalseKnight_142: -226222873
+      FalseKnight_143: 51133567
+      FalseKnight_144: 1076182194
+      FalseKnight_145: 1502617189
+      FalseKnight_146: 1931835358
+      FalseKnight_147: 1876897003
+      FalseKnight_148: -1961936181
+      FalseKnight_149: 462643073
+      FalseKnight_150: 1649422706
+      FalseKnight_151: 853446542
+      FalseKnight_152: 114754768
+      FalseKnight_153: -371889149
+      FalseKnight_154: 1822240691
+      FalseKnight_155: 204609270
+      FalseKnight_156: -1996988841
+      FalseKnight_157: 92117726
+      FalseKnight_158: 1864649616
+      FalseKnight_159: 1450414277
+      FalseKnight_160: 297382964
+      FalseKnight_161: 1723866692
+      FalseKnight_162: -599518274
+      FalseKnight_163: 1576045162
+      FalseKnight_164: -1273430083
+      FalseKnight_165: -1611832873
+      FalseKnight_166: -1012838824
+      FalseKnight_167: 1100493240
+      FalseKnight_168: -1605145529
+      FalseKnight_169: -1783299787
+      FalseKnight_170: -952159177
+      FalseKnight_171: 1927347119
+      FalseKnight_172: -2135303648
+      FalseKnight_173: -932020288
+      FalseKnight_174: -270478175
+      FalseKnight_175: -1546963757
+      FalseKnight_176: -1572376330
+      FalseKnight_177: 1654058683
+      FalseKnight_178: -535244407
+      FalseKnight_179: -1587567118
+      FalseKnight_180: -940131341
+      FalseKnight_181: -1362608421
+      FalseKnight_182: -851479944
+      FalseKnight_183: 355464967
+      FalseKnight_184: 854666872
+      FalseKnight_185: -1827559728
+      FalseKnight_186: 522953371
+      FalseKnight_187: -220844456
+      FalseKnight_188: 640132007
+      FalseKnight_189: -1700439492
+      FalseKnight_190: 945848097
+      FalseKnight_191: 316046114
+      FalseKnight_192: -957293403
+      FalseKnight_193: -1515994049
+      FalseKnight_194: 794684433
+      FalseKnight_195: -1198689957
+      FalseKnight_196: 295653665
+      FalseKnight_197: -1892740912
+      FalseKnight_198: 1188675148
+      FalseKnight_199: 740232365
+      FalseKnight_200: 857358213
+      FalseKnight_201: 1149153807
+      FalseKnight_202: -1340448293
+      FalseKnight_203: -57061803
+      FalseKnight_204: 977428721
+      FalseKnight_205: -1051021461
+      FalseKnight_206: -1374419541
+      FalseKnight_207: -358073912
+      FalseKnight_208: -1421957805
+      FalseKnight_209: -1331370024
+      FalseKnight_210: 1779574811
+      FalseKnight_211: -209981236
+      FalseKnight_212: -2116890440
+      FalseKnight_213: 356270381
+      FalseKnight_214: 1921207949
+      FalseKnight_215: -1426862476
+      FalseKnight_216: -929164312
+      FalseKnight_217: -784305228
+      FalseKnight_218: -906233022
+      FalseKnight_219: -1217878387
+      FalseKnight_22: 984920474
+      FalseKnight_220: 522184126
+      FalseKnight_221: -1727943459
+      FalseKnight_222: -2101486678
+      FalseKnight_223: 1050322460
+      FalseKnight_224: 2112311542
+      FalseKnight_225: 1694163393
+      FalseKnight_226: -908525561
+      FalseKnight_227: -1873417223
+      FalseKnight_27: 521489793
+      FalseKnight_31: 286099358
+      FalseKnight_32: 1751155391
+      FalseKnight_33: 1054064206
+      FalseKnight_34: 1028193295
+      FalseKnight_35: -763651217
+      FalseKnight_36: 1686954873
+      FalseKnight_37: 886882592
+      FalseKnight_45: -1112870353
+      FalseKnight_46: 354119474
+      FalseKnight_47: -1992278966
+      FalseKnight_48: 1095154890
+      FalseKnight_49: 1224684208
+      FalseKnight_50: 544566377
+      FalseKnight_51: 1934281759
+      FalseKnight_52: 529928886
+      FalseKnight_53: 247094504
+      FalseKnight_54: 2104331774
+      FalseKnight_56: -1647356320
+      FalseKnight_58: 90669130
+      FalseKnight_59: 1323667481
+      FalseKnight_6: -2098209938
+      FalseKnight_70: 1378587634
+      FalseKnight_73: 2033870001
+      FalseKnight_74: -1173925341
+      FalseKnight_75: 77664113
+      FalseKnight_76: -1603534707
+      FalseKnight_77: -587893512
+      FalseKnight_78: 1227647383
+      FalseKnight_80: -200816759
+      FalseKnight_9: 765942842
+      FalseKnight_97: -1506063372
+      FalseKnight_98: 1747134089
+      FalseKnight_99: -494203549
+      JUmpAttack1: 751758123
+      JUmpAttack2: 1124904831
+      JUmpAttack3: 1535161277
+      JUmpAttack4: -2090738718
+      JUmpAttack5: 1964808263
+      JUmpAttack6: 16559330
+      Jump1: -2104757261
+      Jump2: -1518340794
+      Jump3: -1558795122
+      Jump4: -1467121987
+      JumpAttackUp1: -1726178173
+      JumpAttackUp2: -1429699708
+      JumpAttackUp3: 343854305
+      JumpAttackUp4: -375481884
+      JumpAttackUp5: 558296277
+      JumpBefore1: 1681737137
+      JumpBefore2: -819890980
+      JumpBefore3: 1265577522
+      JumpLand1: -2108939952
+      JumpLand2: -686951760
+      JumpLand3: -1364050735
+      RunBefore1: 432940294
+      RunBefore2: -347801457
+      Stun1: -943006089
+      Stun2: -1586323893
+      Stun3: -1076641646
+      Stun4: -1505345918
+      Stun5: 1445733354
+      Stun6: 718037111
+      Stun7: -1667081862
+      Stun8: 1597116249
+      Stun9: 295042574
+      StunEnd1: 1754113046
+      StunEnd2: 1611722407
+      StunEnd3: 698670806
+      StunOpen1: -1759781713
+      StunOpen2: -1828022033
+      StunOpen3: 760646058
+      StunOpen4: 948824121
+      StunOpen5: -621908720
+      idle1: 814810002
+      idle2: 87458002
+      idle3: -83756694
+      idle4: -1372657298
+      idle5: -325361936
+      run1: -1593271226
+      run2: -574833085
+      run3: -146337231
+      run4: 495358512
+      run5: 636970666
+      turn1: 1543944429
+      turn2: -2032642108
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
